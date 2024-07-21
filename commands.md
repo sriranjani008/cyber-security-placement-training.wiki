@@ -22,7 +22,7 @@ first 12 words.
 ![Screenshot at 2024-07-16 09-40-26](https://github.com/user-attachments/assets/5253af22-aab5-48b8-96c1-4716730afaed)
 
   S-9: Type the command "ps" it will show the informations about the process which is running in our system.
- S-10: Type the command "ps aux" it will show the informations about the bakground running process including root users,groups,other, memory and CPU percentage.
+ S-10: Type the command "ps aux" it will show the informations about the background running process including root users,groups,other, memory and CPU percentage.
  
 ![Screenshot at 2024-07-16 10-14-57](https://github.com/user-attachments/assets/b2cde366-02b6-40b0-bd1a-436547343d4a)
 

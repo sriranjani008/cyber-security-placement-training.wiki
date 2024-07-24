@@ -7,5 +7,5 @@ s-3: Set DNS server for the server and turn on DNS.
 
 s-4: Type name (i.e srii.in) and address (server 1 IP) on DNS click on add.
 
-s-5: Click on PC > desktop > web browser > type the name (srii.txt) click on go and get the output.
+s-5: Click on PC > desktop > web browser > type the name (srii.in) click on go and get the output.
 ![Screenshot (29)](https://github.com/user-attachments/assets/fbe9b870-ce92-4859-958d-1db1b5cddf04)
